@@ -9,6 +9,7 @@ Simulation and visualization assets for SCHUNK mechatronic grippers. The reposit
 | EGK | EGK 25 | - | [schunk_egk_25.usd](EGK/EGK%2025/schunk_egk_25.usd) | Included in USD asset |
 | EGK | EGK 40 AIS | [schunk_egk40_ais.urdf](EGK/EGK%2040%20AIS/schunk_egk40_ais.urdf) | [SCHUNK_EGK_40_AIS.usd](EGK/EGK%2040%20AIS/SCHUNK_EGK_40_AIS.usd) | STL |
 | EGU | EGU 50 | - | [schunk_egu_50.usd](EGU/EGU%2050/schunk_egu_50.usd) | Included in USD asset |
+| EGU | EGU 60 | [schunk_egu_60.urdf](EGU/EGU%2060/urdf/schunk_egu_60.urdf), [schunk_egu_60_base.urdf](EGU/EGU%2060/urdf/schunk_egu_60_base.urdf) | - | STL |
 | EZU | EZU 35 | - | [schunk_ezu_35.usd](EZU/EZU%2035/schunk_ezu_35.usd) | Included in USD asset |
 
 ## License
